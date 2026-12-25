@@ -1,0 +1,588 @@
+# Copyright (C) 2026 Ecreate Infotech
+# This file is distributed under the GPL-2.0+.
+msgid ""
+msgstr ""
+"Project-Id-Version: Ecreate Blog Importer for RSS and Substack 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ecreate-blog-importer\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-17T03:56:39+00:00\n"
+"X-Domain: ecreate-blog-importer\n"
+
+#. translators: 1: number of posts, 2: blog name or file name.
+#: admin/templates/page.php:204
+#, php-format
+msgid "%1$s post found in %2$s"
+msgid_plural "%1$s posts found in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of pictures.
+#: admin/class-ecbimp-admin.php:270
+#, php-format
+msgid "%s picture"
+msgid_plural "%s pictures"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: admin/templates/page.php:168
+#, php-format
+msgid "%s post could not be imported; the reason is shown beside it below."
+msgid_plural "%s posts could not be imported; the reason is shown beside each below."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of posts.
+#: admin/templates/page.php:156
+#, php-format
+msgid "%s post imported"
+msgid_plural "%s posts imported"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of words.
+#: admin/class-ecbimp-admin.php:262
+#, php-format
+msgid "%s word"
+msgid_plural "%s words"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/class-ecbimp-admin.php:223
+msgid "(no title)"
+msgstr ""
+
+#: admin/templates/page.php:233
+msgid "A Medium feed holds only your 10 latest posts. Older posts are not in it."
+msgstr ""
+
+#. translators: %s: largest upload size, such as 8 MB.
+#: admin/templates/page.php:84
+#, php-format
+msgid "A Substack export (.zip) or a saved feed (.xml). Largest file: %s."
+msgstr ""
+
+#: admin/templates/page.php:231
+msgid "A Substack feed holds only your latest 20 posts. For every post, export from Substack (Settings > Exports > Create new export) and upload the ZIP instead."
+msgstr ""
+
+#: admin/templates/page.php:250
+msgid "All as drafts, to check before publishing"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:288
+msgid "Already on this site"
+msgstr ""
+
+#: admin/templates/page.php:249
+msgid "As on the old blog: published posts are published"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:62 admin/class-ecbimp-admin.php:63 admin/templates/page.php:25
+msgid "Blog Importer"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:82
+msgid "Blog Importer (RSS, Substack)"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:158 admin/templates/page.php:132
+msgid "Cancel"
+msgstr ""
+
+#: admin/templates/page.php:253
+msgid "Categories"
+msgstr ""
+
+#: admin/templates/page.php:173
+msgid "Check a few of them, then point your old addresses at the new posts with the redirect list."
+msgstr ""
+
+#: admin/templates/page.php:359
+msgid "Contact Us"
+msgstr ""
+
+#: admin/templates/page.php:316
+msgid "Content"
+msgstr ""
+
+#: admin/templates/page.php:276
+msgid "Copy pictures into the Media Library"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:164
+msgid "Delete every post this import created, and the pictures it copied? Posts you have edited since are deleted too. This cannot be undone."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:150
+msgid "Done. Showing what was found..."
+msgstr ""
+
+#: admin/templates/page.php:182
+msgid "Download redirect list"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: ecreate-blog-importer.php
+msgid "Ecreate Blog Importer for RSS and Substack"
+msgstr ""
+
+#. Author of the plugin
+#: ecreate-blog-importer.php
+msgid "Ecreate Infotech"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:284 admin/class-ecbimp-admin.php:290
+msgid "Edit"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:400
+msgid "Enter your blog's address, or choose a file to upload."
+msgstr ""
+
+#: admin/templates/page.php:55
+msgid "Examples:"
+msgstr ""
+
+#: admin/templates/page.php:51
+msgid "Find posts"
+msgstr ""
+
+#: admin/templates/page.php:128
+msgid "Finding the feed..."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:155
+msgid "Finishing..."
+msgstr ""
+
+#: admin/templates/page.php:106
+msgid "Ghost, Blogger, Tumblr"
+msgstr ""
+
+#. translators: %s: post title.
+#: admin/class-ecbimp-admin.php:234
+#, php-format
+msgid "Import %s"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:167 admin/templates/page.php:288
+#, php-format
+msgid "Import %s post"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:160
+#, php-format
+msgid "Import %s post now?"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:169
+#, php-format
+msgid "Import %s posts"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:162
+#, php-format
+msgid "Import %s posts now?"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:110
+msgid "Import a blog"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:83
+msgid "Import a blog from its RSS or Atom feed, or from a Substack export, with its pictures, dates and categories."
+msgstr ""
+
+#. Description of the plugin
+#: ecreate-blog-importer.php
+msgid "Import a blog into WordPress from its RSS or Atom feed, or from a Substack export. Pictures come into the Media Library, posts become clean blocks, and the original dates are kept."
+msgstr ""
+
+#: admin/templates/page.php:218
+msgid "Import a different blog"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:282
+msgid "Imported"
+msgstr ""
+
+#. translators: 1: number done, 2: total.
+#: admin/class-ecbimp-admin.php:152
+#, php-format
+msgid "Importing %1$s of %2$s..."
+msgstr ""
+
+#. translators: 1: number done, 2: total.
+#: admin/class-ecbimp-admin.php:154
+#, php-format
+msgid "Importing %1$s of %2$s... copying pictures"
+msgstr ""
+
+#: admin/templates/page.php:118
+msgid "It deletes every post and picture the import created."
+msgstr ""
+
+#: admin/templates/page.php:255
+msgid "Keep the blog's own categories"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:163
+msgid "Keep this page open until it finishes. If it stops, open the screen again and it carries on where it left off."
+msgstr ""
+
+#: admin/templates/page.php:110
+msgid "Medium, Wix, Squarespace and others"
+msgstr ""
+
+#: admin/templates/page.php:364
+msgid "More free plugins by Ecreate"
+msgstr ""
+
+#: admin/templates/page.php:355
+msgid "Moving your whole site?"
+msgstr ""
+
+#: admin/templates/page.php:239
+msgid "Need every post moved in full? We can do it for you."
+msgstr ""
+
+#: admin/templates/page.php:267
+msgid "No extra category"
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:175
+msgid "No posts were found in this file."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:293
+msgid "Not imported"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:251
+msgid "Not published on the old blog"
+msgstr ""
+
+#: admin/templates/page.php:116
+msgid "Nothing changes until you say so."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:552
+msgid "Nothing was chosen."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:100
+msgid "Open the Blog Importer"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:247
+msgid "Original"
+msgstr ""
+
+#: admin/templates/page.php:53
+msgid "Paste the address of the blog, or of its feed. The feed is found for you, and every page of it is read where the platform allows."
+msgstr ""
+
+#: admin/templates/page.php:103
+msgid "Paste the address. Every page of the feed is read, so the whole blog comes across."
+msgstr ""
+
+#: admin/templates/page.php:107
+msgid "Paste the address. Ghost and Blogger feeds are read page by page."
+msgstr ""
+
+#: admin/templates/page.php:111
+msgid "Paste the address. Their feeds hold only recent posts, and Wix gives only a summary of each; the list tells you when that is the case."
+msgstr ""
+
+#: admin/templates/page.php:275
+msgid "Pictures"
+msgstr ""
+
+#: admin/templates/page.php:117
+msgid "Pictures move too."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:128
+msgid "Please enter the address of your blog or its feed, starting with https://"
+msgstr ""
+
+#: admin/templates/page.php:315
+msgid "Post"
+msgstr ""
+
+#: admin/templates/page.php:248
+msgid "Post status"
+msgstr ""
+
+#: admin/templates/page.php:259
+msgid "Put every post in"
+msgstr ""
+
+#: admin/templates/page.php:126
+msgid "Reading your blog"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:147
+#, php-format
+msgid "Reading your blog... %s post found so far."
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:149
+#, php-format
+msgid "Reading your blog... %s posts found so far."
+msgstr ""
+
+#: admin/templates/page.php:376
+msgid "See all our plugins"
+msgstr ""
+
+#: admin/templates/page.php:178
+msgid "See your posts"
+msgstr ""
+
+#: admin/templates/page.php:229
+msgid "Some posts in this feed are summaries, not the whole post: the feed gives only the first lines. They are marked \"Summary only\" below. Importing them still gives you the title, date and summary, with a link back to the full post."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:156
+msgid "Something went wrong. Please reload the page and try again."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:165
+msgid "Start a new import? The list below is cleared. Posts already imported stay where they are, but this import can no longer be undone from here."
+msgstr ""
+
+#: admin/templates/page.php:317
+msgid "Status"
+msgstr ""
+
+#: admin/templates/page.php:98
+msgid "Substack"
+msgstr ""
+
+#: admin/templates/page.php:212
+msgid "Substack export"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:254
+msgid "Summary only"
+msgstr ""
+
+#: includes/class-ecbimp-substack.php:296
+msgid "The ZIP file could not be opened. Download the export from Substack again and upload it without unpacking it."
+msgstr ""
+
+#. translators: %s: the reason the site could not be reached.
+#: includes/class-ecbimp-reader.php:434
+#, php-format
+msgid "The address could not be reached: %s"
+msgstr ""
+
+#: admin/templates/page.php:48
+msgid "The blog's address"
+msgstr ""
+
+#: includes/class-ecbimp-substack.php:98 includes/class-ecbimp-substack.php:169
+msgid "The export has no posts in it."
+msgstr ""
+
+#: includes/class-ecbimp-feed.php:64
+msgid "The feed is empty."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:285
+msgid "The feed was found, but it has no posts in it."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:374 admin/class-ecbimp-admin.php:387
+msgid "The file could not be uploaded. Please try again."
+msgstr ""
+
+#. translators: %s: largest upload size, such as 8 MB.
+#: admin/class-ecbimp-admin.php:371
+#, php-format
+msgid "The file is larger than this site accepts (%s). Ask your host to raise the upload limit."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:110
+msgid "The importer could not create its table in the database, so it cannot work yet. Ask your host whether the database user may create tables, then reload this page to try again."
+msgstr ""
+
+#: admin/templates/page.php:191
+msgid "The redirect list is a CSV of old address and new address. It loads straight into the free Redirection plugin (Tools > Redirection > Import), and works with any other redirect tool."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:161 includes/class-ecbimp-reader.php:164
+msgid "The uploaded file could not be read."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:515
+msgid "There is no import in progress. Please reload the page."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:203
+msgid "There is nothing to read. Please start again."
+msgstr ""
+
+#: admin/templates/page.php:117
+msgid "They are copied into your Media Library, so they keep working after the old blog is closed."
+msgstr ""
+
+#: includes/class-ecbimp-substack.php:83
+msgid "This ZIP is not a Substack export: it has no posts.csv inside. In Substack, open Settings, then Exports, and create a new export. Upload the ZIP it gives you without changing it."
+msgstr ""
+
+#. translators: 1: largest size of one file, such as 20 MB. 2: largest size of all files together.
+#: includes/class-ecbimp-substack.php:277
+#, php-format
+msgid "This export is too large to read safely: unpacked, one file may be up to %1$s and all posts together up to %2$s. Nothing was imported."
+msgstr ""
+
+#: includes/class-ecbimp-feed.php:70
+msgid "This feed could not be read safely."
+msgstr ""
+
+#: admin/templates/page.php:235
+msgid "This feed may hold only the latest posts: it gave one page and offers no way to ask for older ones."
+msgstr ""
+
+#: includes/class-ecbimp-feed.php:105
+msgid "This file is XML, but not an RSS or Atom feed."
+msgstr ""
+
+#: includes/class-ecbimp-feed.php:91
+msgid "This is not a feed that can be read. Check the address, or upload the feed file instead."
+msgstr ""
+
+#: includes/class-ecbimp-import.php:72
+msgid "This post is no longer waiting to be imported."
+msgstr ""
+
+#: includes/class-ecbimp-substack.php:46
+msgid "This server cannot open ZIP files, because the PHP extension \"zip\" is off. Ask your host to turn it on, or paste your blog's address instead."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:105
+msgid "This server cannot read feeds, because the PHP extension \"dom\" is off. Ask your host to turn it on."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:440
+msgid "This site has no RSS or Atom feed, so its posts cannot be read from here. Most blog platforms publish one; if yours does, paste the feed address (often ending in /feed or /rss)."
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:172
+msgid "Tick at least one post to import."
+msgstr ""
+
+#: admin/templates/page.php:311
+msgid "Tick or untick every post"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:170 admin/templates/page.php:293
+msgid "Tick the posts to import"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:171
+msgid "Try another address"
+msgstr ""
+
+#: admin/templates/page.php:118
+msgid "Undo is one click."
+msgstr ""
+
+#: admin/templates/page.php:187
+msgid "Undo this import"
+msgstr ""
+
+#. translators: %s: number of posts.
+#: admin/class-ecbimp-admin.php:445
+#, php-format
+msgid "Undone: %s post and its pictures were deleted. The list is ready to import again."
+msgid_plural "Undone: %s posts and their pictures were deleted. The list is ready to import again."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/templates/page.php:297
+msgid "Untick any post you do not want."
+msgstr ""
+
+#: includes/class-ecbimp-reader.php:167
+msgid "Upload a Substack export (.zip) or a feed file (.xml)."
+msgstr ""
+
+#: admin/templates/page.php:74
+msgid "Upload a file"
+msgstr ""
+
+#: admin/templates/page.php:77
+msgid "Upload and read"
+msgstr ""
+
+#: admin/templates/page.php:99
+msgid "Upload the export: in Substack open Settings, then Exports, then Create new export. It holds every post, paid posts and drafts included. The address works too, but Substack's feed only holds the latest 20 posts."
+msgstr ""
+
+#: admin/templates/page.php:277
+msgid "Use the first picture as the featured image"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:285
+msgid "View"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:296
+msgid "Waiting"
+msgstr ""
+
+#: admin/templates/page.php:356
+msgid "We move complete sites to WordPress from Wix, Squarespace, Substack, Medium and others: every page rebuilt, design, forms, shop and redirects included. Tell us about your site."
+msgstr ""
+
+#: admin/templates/page.php:45
+msgid "Where is the blog you want to import?"
+msgstr ""
+
+#: admin/templates/page.php:94
+msgid "Which way suits your blog"
+msgstr ""
+
+#: admin/templates/page.php:102
+msgid "WordPress and WordPress.com"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:157
+msgid "Yes, continue"
+msgstr ""
+
+#: admin/class-ecbimp-admin.php:338 admin/class-ecbimp-admin.php:509 admin/class-ecbimp-admin.php:592
+msgid "You are not allowed to import posts."
+msgstr ""
+
+#: admin/templates/page.php:116
+msgid "You see every post found, and choose which to import."
+msgstr ""
+
+#: admin/templates/page.php:50
+msgid "e.g. https://yourblog.com/feed/"
+msgstr ""
+
+#: admin/templates/page.php:71
+msgid "or"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-ecbimp-reader.php:597
+#, php-format
+msgid "the site answered with error %d."
+msgstr ""
